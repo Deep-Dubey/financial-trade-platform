@@ -1,0 +1,10 @@
+apache-airflow==2.10.2
+pyspark==3.5.2
+google-cloud-storage
+google-cloud-bigquery
+google-cloud-secret-manager
+google-cloud-logging
+google-auth
+pandas
+pyarrow
+pytest
