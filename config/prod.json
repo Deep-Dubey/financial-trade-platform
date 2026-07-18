@@ -1,0 +1,25 @@
+{
+    "environment": "prod",
+
+    "project_id": "project-eac6eab1-4acc-46e1-81e",
+
+    "region": "asia-south1",
+
+    "raw_bucket": "finance-raw-data-project-eac6eab1-4acc-46e1-81e",
+
+    "spark_bucket": "finance-spark-jobs-project-eac6eab1-4acc-46e1-81e",
+
+    "dag_bucket": "finance-airflow-dags-project-eac6eab1-4acc-46e1-81e",
+
+    "temp_bucket": "finance-temp-project-eac6eab1-4acc-46e1-81e",
+
+    "logs_bucket": "finance-logs-project-eac6eab1-4acc-46e1-81e",
+
+    "dataset": "finance_dw",
+
+    "composer_service_account":
+    "composer-sa@project-eac6eab1-4acc-46e1-81e.iam.gserviceaccount.com",
+
+    "dataproc_service_account":
+    "dataproc-sa@project-eac6eab1-4acc-46e1-81e.iam.gserviceaccount.com"
+}
