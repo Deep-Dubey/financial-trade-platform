@@ -1,0 +1,13 @@
+security,company_name,sector,exchange,currency
+AAPL,Apple,Technology,NASDAQ,USD
+MSFT,Microsoft,Technology,NASDAQ,USD
+GOOGL,Alphabet,Technology,NASDAQ,USD
+AMZN,Amazon,E-Commerce,NASDAQ,USD
+TSLA,Tesla,Automobile,NASDAQ,USD
+NVDA,NVIDIA,Technology,NASDAQ,USD
+RELIANCE,Reliance,Energy,NSE,INR
+TCS,TCS,IT,NSE,INR
+INFY,Infosys,IT,NSE,INR
+HDFCBANK,HDFC Bank,Banking,NSE,INR
+ICICIBANK,ICICI Bank,Banking,NSE,INR
+SBIN,State Bank of India,Banking,NSE,INR

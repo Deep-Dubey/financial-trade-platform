@@ -1,0 +1,82 @@
+[
+  {
+    "name": "trade_id",
+    "type": "STRING",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "customer_id",
+    "type": "STRING",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "account_id",
+    "type": "STRING",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "security",
+    "type": "STRING",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "trade_timestamp",
+    "type": "TIMESTAMP",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "trade_date",
+    "type": "DATE",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "trade_year",
+    "type": "INTEGER",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "trade_month",
+    "type": "INTEGER",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "quantity",
+    "type": "INTEGER",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "price",
+    "type": "FLOAT",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "trade_amount",
+    "type": "FLOAT",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "trade_amount_inr",
+    "type": "FLOAT",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "currency",
+    "type": "STRING",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "exchange",
+    "type": "STRING",
+    "mode": "REQUIRED"
+  },
+  {
+    "name": "processing_timestamp",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "batch_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  }
+]

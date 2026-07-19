@@ -5,6 +5,8 @@
 
     "region": "asia-south1",
 
+    "dataset": "finance_dw",
+
     "raw_bucket": "finance-raw-data-project-eac6eab1-4acc-46e1-81e",
 
     "spark_bucket": "finance-spark-jobs-project-eac6eab1-4acc-46e1-81e",
@@ -15,11 +17,101 @@
 
     "logs_bucket": "finance-logs-project-eac6eab1-4acc-46e1-81e",
 
-    "dataset": "finance_dw",
+    "composer_service_account": "composer-sa@project-eac6eab1-4acc-46e1-81e.iam.gserviceaccount.com",
 
-    "composer_service_account":
-    "composer-sa@project-eac6eab1-4acc-46e1-81e.iam.gserviceaccount.com",
+    "dataproc_service_account": "dataproc-sa@project-eac6eab1-4acc-46e1-81e.iam.gserviceaccount.com",
 
-    "dataproc_service_account":
-    "dataproc-sa@project-eac6eab1-4acc-46e1-81e.iam.gserviceaccount.com"
+    "input": {
+
+        "trades": "data/sample/trades/trades_20260718.csv",
+
+        "customers": "data/sample/customers/customers.csv",
+
+        "accounts": "data/sample/accounts/accounts.csv",
+
+        "security_master": "data/sample/securities/security_master.csv",
+
+        "exchange_rates": "data/sample/exchange_rates/exchange_rates.csv"
+
+    },
+
+    "output": {
+
+        "fact_trade": "output/fact_trade",
+
+        "dim_customer": "output/dim_customer",
+
+        "dim_account": "output/dim_account",
+
+        "dim_security": "output/dim_security",
+
+        "rejects": "output/rejects",
+
+        "audit": "audit",
+
+        "logs": "logs"
+
+    },
+
+    "gcs": {
+
+        "fact_trade": "fact_trade",
+
+        "dim_customer": "dim_customer",
+
+        "dim_account": "dim_account",
+
+        "dim_security": "dim_security",
+
+        "rejects": "rejects",
+
+        "audit": "audit",
+
+        "logs": "logs"
+
+    },
+
+    "bigquery": {
+
+        "dataset": "finance_dw",
+
+        "fact_trade_table": "fact_trade",
+
+        "dim_customer_table": "dim_customer",
+
+        "dim_account_table": "dim_account",
+
+        "dim_security_table": "dim_security",
+
+        "audit_table": "etl_audit"
+
+    },
+
+    "spark": {
+
+        "app_name": "Financial Trade Platform",
+
+        "shuffle_partitions": 8,
+
+        "driver_memory": "2g",
+
+        "executor_memory": "2g"
+
+    },
+
+    "airflow": {
+
+        "dag_id": "financial_trade_pipeline",
+
+        "schedule": "@daily"
+
+    },
+
+    "dataproc": {
+
+        "cluster_name": "finance-etl-cluster",
+
+        "temp_bucket": "finance-temp-project-eac6eab1-4acc-46e1-81e"
+
+    }
 }
